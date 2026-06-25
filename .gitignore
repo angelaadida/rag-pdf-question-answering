@@ -1,0 +1,29 @@
+# Environment & API keys
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.venv/
+
+# Data (PDFs may be large or confidential)
+data/
+*.pdf
+
+# Vector store cache
+faiss_index/
+*.faiss
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
